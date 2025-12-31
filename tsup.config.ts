@@ -1,0 +1,16 @@
+import { defineConfig } from "tsup";
+
+export default defineConfig({
+  entry: ["src/index.ts"],
+  dts: true,
+  format: ["esm", "cjs"],
+  sourcemap: true,
+  clean: true,
+  target: "es2020",
+  loader: {
+    ".whl": "file",
+  },
+  esbuildOptions(options) {
+    options.assetNames = "[name]";
+  },
+});
