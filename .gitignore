@@ -1,0 +1,6 @@
+node_modules
+package-lock.json
+dist
+examples/wasm-chunkwise-consumer/node_modules
+examples/wasm-chunkwise-consumer/package-lock.json
+examples/wasm-chunkwise-consumer/.netlify
